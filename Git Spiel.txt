@@ -1,0 +1,33 @@
+Git Spiel
+
+Aufgabe 1 
+
+Erst habe ich die Repo geklont. Dann habe ich auf den  Branch Master gewechselt. Danach wurde eine Datei verändert, die im Branch end nicht bearbeitet wurde. Ich habe die Datei rucksack.md ausgewählt und ein neues Item hinzugefügt. Zum Schluss wurden die Änderungen mit git add und git commit gespeichert.
+Eigentlich sollte bei dieser Aufgabe normalerweise kein Konflikt entstehen, da die geänderte Datei im Branch end nicht verändert wurde. Git kann Änderungen dann automatisch zusammenführen.
+Bei meinem ersten Versuch gab es trotzdem Konflikte. Der Grund dafür war wahrscheinlich, dass noch alte Merge-Zustände oder Änderungen aus vorherigen Experimenten vorhanden waren. Außerdem wurden teilweise dieselben Dateien verwendet, die bereits in anderen Aufgaben verändert worden waren.
+
+Wenn nur ein Branch eine Datei verändert hat, kann Git die Änderungen automatisch übernehmen.
+
+Aufgabe 2
+
+Für diese Aufgabe wurde wieder ein frischer Klon erstellt. Danach wurde auch wieder auf den Branch Master gewechselt. Diesmal wurde eine Datei verändert, die auch im Branch end bearbeitet wurde. Ich habe eine andere Stelle der Datei verändert  als die Änderungen im Branch end.
+Dafür habe ich die Datei hero.md verwendet. Am Ende der Datei habe ich eine zusätzliche Notiz eingefügt. Danach wurden die Änderungen committed und anschließend der Branch end gemerged.
+
+Der Merge funktionierte ohne Konflikte. Git hat dann die Meldung ausgegeben:
+Merge made by the 'ort' strategy.
+
+Das bedeutet, dass Git die Änderungen annimmt solange es in unterschiedlichen Bereichen ist.
+
+
+Aufgabe 3 
+
+Für die dritte Aufgabe wurde erneut ein frischer Klon verwendet. Anschließend wurde in Master dieselbe Stelle der Datei rucksack.md verändert, die bereits im Branch end geändert wurde.
+Beim Merge entstand ein Konflikt:
+CONFLICT (content): Merge conflict in rucksack.md 
+
+Git konnte den Merge nicht automatisch durchführen.
+Die Datei wurde dann manuell bearbeitet. Dabei wurde entschieden, welche Inhalte übernommen werden sollen. Die Konfliktmarker wurden entfernt und die Datei gespeichert.
+Danach wurde Git mitgeteilt, dass der Konflikt gelöst wurde.
+Der Konflikt entstand, weil die gleiche Zeile in beiden Branches unterschiedlich verändert wurde. Git konnte nicht automatisch wissen, welche Änderung richtig ist.
+
+
